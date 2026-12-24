@@ -21,8 +21,7 @@ CI runs on pull requests only, never on pushes to `main`. Required checks are
 
 ## Requirements
 
-- Runtime: PHP `^8.3`
-- Development: PHP 8.4+ because Pest 5 requires it
+- Runtime: PHP `^8.4`
 - Laravel 11, 12, or 13 via `illuminate/*`
 
 ## Layout

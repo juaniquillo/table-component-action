@@ -13,8 +13,7 @@ Simple package providing table cell action/recipe components and table builders.
 
 ## Requirements
 
-- PHP ^8.3
-- PHP 8.4+ for development (Pest 5 requires it)
+- PHP ^8.4
 
 ## Installation
 
