@@ -23,8 +23,6 @@ jobs:
 
     strategy:
       fail-fast: false
-      # Pest 5 requires PHP 8.4, so the matrix starts at 8.4 even though
-      # the package itself supports PHP 8.3.
       matrix:
         php: [ "8.4", "8.5" ]
 
