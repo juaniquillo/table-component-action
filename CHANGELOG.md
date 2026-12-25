@@ -2,6 +2,10 @@
 
 All notable changes to `juaniquillo/table-component-action` are documented here.
 
+## [0.3.1] - 2026-12-25
+
+- Require `juaniquillo/crud-assistant ^0.4.0` (constraint-only; no API changes).
+
 ## [0.3.0] - 2026-12-24
 
 - **Breaking:** require PHP `^8.4` (PHP 8.3 is no longer supported).
